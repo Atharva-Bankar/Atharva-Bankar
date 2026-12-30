@@ -14,7 +14,7 @@ Full-stack SaaS-style operations platform built with **React 19, Vite, Node.js, 
 - Streaming PDF invoice generation, filtered reports, escaped multi-entity search, and authenticated Socket.IO notifications.
 - Verified with **8 passing integration tests** against a disposable in-memory MongoDB replica set.
 
-### [ClientFlow](https://github.com/Atharva-Bankar/Daily-Task) — Task, Calendar & Team Management Platform
+### [ClientFlow](https://github.com/Atharva-Bankar/ClientFlow) — Task, Calendar & Team Management Platform
 Full-stack task and team workspace built with **React 19, Vite, Tailwind CSS, Node.js, Express 5, MongoDB, and JWT**.
 - Secure JWT authentication (public signup locked to `employee` role) with password change support.
 - Role-based dashboards (`admin`, `manager`, `employee`) backed by live MongoDB aggregations.
